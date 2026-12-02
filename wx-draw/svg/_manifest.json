@@ -1,0 +1,619 @@
+{
+  "version": "1.0",
+  "source": "love-draw/miniprogram/subpkg/studio/config/refArt.js",
+  "viewBox": [
+    400,
+    500
+  ],
+  "total": 76,
+  "items": [
+    {
+      "id": "ant",
+      "name": "小蚂蚁",
+      "cat": "bug",
+      "tagline": "",
+      "file": "ant.svg",
+      "paths": 160
+    },
+    {
+      "id": "apple",
+      "name": "大苹果",
+      "cat": "food",
+      "tagline": "",
+      "file": "apple.svg",
+      "paths": 24
+    },
+    {
+      "id": "astronaut",
+      "name": "宇航员",
+      "cat": "people",
+      "tagline": "",
+      "file": "astronaut.svg",
+      "paths": 160
+    },
+    {
+      "id": "bee",
+      "name": "小蜜蜂",
+      "cat": "bug",
+      "tagline": "",
+      "file": "bee.svg",
+      "paths": 48
+    },
+    {
+      "id": "bird",
+      "name": "小鸟",
+      "cat": "animal",
+      "tagline": "",
+      "file": "bird.svg",
+      "paths": 113
+    },
+    {
+      "id": "boat",
+      "name": "小帆船",
+      "cat": "traffic",
+      "tagline": "",
+      "file": "boat.svg",
+      "paths": 129
+    },
+    {
+      "id": "brachio",
+      "name": "腕龙",
+      "cat": "dino",
+      "tagline": "",
+      "file": "brachio.svg",
+      "paths": 106
+    },
+    {
+      "id": "bridge",
+      "name": "小桥",
+      "cat": "house",
+      "tagline": "",
+      "file": "bridge.svg",
+      "paths": 160
+    },
+    {
+      "id": "burger",
+      "name": "汉堡",
+      "cat": "food",
+      "tagline": "",
+      "file": "burger.svg",
+      "paths": 78
+    },
+    {
+      "id": "butterfly",
+      "name": "蝴蝶",
+      "cat": "bug",
+      "tagline": "",
+      "file": "butterfly.svg",
+      "paths": 130
+    },
+    {
+      "id": "cactus",
+      "name": "仙人掌",
+      "cat": "plant",
+      "tagline": "",
+      "file": "cactus.svg",
+      "paths": 108
+    },
+    {
+      "id": "cake",
+      "name": "生日蛋糕",
+      "cat": "food",
+      "tagline": "",
+      "file": "cake.svg",
+      "paths": 160
+    },
+    {
+      "id": "camp",
+      "name": "露营",
+      "cat": "house",
+      "tagline": "",
+      "file": "camp.svg",
+      "paths": 160
+    },
+    {
+      "id": "car",
+      "name": "小汽车",
+      "cat": "traffic",
+      "tagline": "",
+      "file": "car.svg",
+      "paths": 98
+    },
+    {
+      "id": "cat",
+      "name": "小猫咪",
+      "cat": "animal",
+      "tagline": "",
+      "file": "cat.svg",
+      "paths": 57
+    },
+    {
+      "id": "christmas",
+      "name": "圣诞树",
+      "cat": "festival",
+      "tagline": "",
+      "file": "christmas.svg",
+      "paths": 160
+    },
+    {
+      "id": "city",
+      "name": "城市",
+      "cat": "house",
+      "tagline": "",
+      "file": "city.svg",
+      "paths": 160
+    },
+    {
+      "id": "cloud",
+      "name": "白云",
+      "cat": "sky",
+      "tagline": "",
+      "file": "cloud.svg",
+      "paths": 58
+    },
+    {
+      "id": "clover",
+      "name": "四叶草",
+      "cat": "plant",
+      "tagline": "",
+      "file": "clover.svg",
+      "paths": 97
+    },
+    {
+      "id": "cookie",
+      "name": "饼干",
+      "cat": "food",
+      "tagline": "",
+      "file": "cookie.svg",
+      "paths": 97
+    },
+    {
+      "id": "dino",
+      "name": "小恐龙",
+      "cat": "dino",
+      "tagline": "",
+      "file": "dino.svg",
+      "paths": 125
+    },
+    {
+      "id": "dino_baby",
+      "name": "小恐龙宝宝",
+      "cat": "dino",
+      "tagline": "",
+      "file": "dino_baby.svg",
+      "paths": 112
+    },
+    {
+      "id": "dino_egg",
+      "name": "恐龙蛋",
+      "cat": "dino",
+      "tagline": "",
+      "file": "dino_egg.svg",
+      "paths": 154
+    },
+    {
+      "id": "doctor",
+      "name": "医生",
+      "cat": "people",
+      "tagline": "",
+      "file": "doctor.svg",
+      "paths": 160
+    },
+    {
+      "id": "dog",
+      "name": "小狗",
+      "cat": "animal",
+      "tagline": "",
+      "file": "dog.svg",
+      "paths": 55
+    },
+    {
+      "id": "dolphin",
+      "name": "海豚",
+      "cat": "ocean",
+      "tagline": "",
+      "file": "dolphin.svg",
+      "paths": 66
+    },
+    {
+      "id": "donut",
+      "name": "甜甜圈",
+      "cat": "food",
+      "tagline": "",
+      "file": "donut.svg",
+      "paths": 36
+    },
+    {
+      "id": "dragon",
+      "name": "小飞龙",
+      "cat": "dino",
+      "tagline": "",
+      "file": "dragon.svg",
+      "paths": 160
+    },
+    {
+      "id": "dragonfly",
+      "name": "蜻蜓",
+      "cat": "bug",
+      "tagline": "",
+      "file": "dragonfly.svg",
+      "paths": 160
+    },
+    {
+      "id": "elephant",
+      "name": "大象",
+      "cat": "animal",
+      "tagline": "",
+      "file": "elephant.svg",
+      "paths": 69
+    },
+    {
+      "id": "family",
+      "name": "一家人",
+      "cat": "people",
+      "tagline": "",
+      "file": "family.svg",
+      "paths": 160
+    },
+    {
+      "id": "farm",
+      "name": "农场",
+      "cat": "house",
+      "tagline": "",
+      "file": "farm.svg",
+      "paths": 160
+    },
+    {
+      "id": "fish",
+      "name": "小丑鱼",
+      "cat": "ocean",
+      "tagline": "",
+      "file": "fish.svg",
+      "paths": 50
+    },
+    {
+      "id": "fox",
+      "name": "小狐狸",
+      "cat": "animal",
+      "tagline": "",
+      "file": "fox.svg",
+      "paths": 146
+    },
+    {
+      "id": "icecream",
+      "name": "冰淇淋",
+      "cat": "food",
+      "tagline": "",
+      "file": "icecream.svg",
+      "paths": 122
+    },
+    {
+      "id": "jellyfish",
+      "name": "水母",
+      "cat": "ocean",
+      "tagline": "",
+      "file": "jellyfish.svg",
+      "paths": 109
+    },
+    {
+      "id": "ladybug",
+      "name": "瓢虫",
+      "cat": "bug",
+      "tagline": "",
+      "file": "ladybug.svg",
+      "paths": 38
+    },
+    {
+      "id": "lantern",
+      "name": "小灯笼",
+      "cat": "festival",
+      "tagline": "",
+      "file": "lantern.svg",
+      "paths": 94
+    },
+    {
+      "id": "lion",
+      "name": "小狮子",
+      "cat": "animal",
+      "tagline": "",
+      "file": "lion.svg",
+      "paths": 69
+    },
+    {
+      "id": "me",
+      "name": "我自己",
+      "cat": "people",
+      "tagline": "",
+      "file": "me.svg",
+      "paths": 136
+    },
+    {
+      "id": "meme_battery",
+      "name": "电量不足",
+      "cat": "meme",
+      "tagline": "",
+      "file": "meme_battery.svg",
+      "paths": 119
+    },
+    {
+      "id": "meme_blank",
+      "name": "发呆水豚",
+      "cat": "meme",
+      "tagline": "",
+      "file": "meme_blank.svg",
+      "paths": 49
+    },
+    {
+      "id": "meme_duck",
+      "name": "加油小鸭",
+      "cat": "meme",
+      "tagline": "",
+      "file": "meme_duck.svg",
+      "paths": 132
+    },
+    {
+      "id": "meme_moyu",
+      "name": "摸鱼小熊",
+      "cat": "meme",
+      "tagline": "",
+      "file": "meme_moyu.svg",
+      "paths": 160
+    },
+    {
+      "id": "meme_office",
+      "name": "打工人小鸡",
+      "cat": "meme",
+      "tagline": "",
+      "file": "meme_office.svg",
+      "paths": 160
+    },
+    {
+      "id": "meme_shy",
+      "name": "社恐小蘑菇",
+      "cat": "meme",
+      "tagline": "",
+      "file": "meme_shy.svg",
+      "paths": 105
+    },
+    {
+      "id": "meme_sighcat",
+      "name": "叹气小猫",
+      "cat": "meme",
+      "tagline": "",
+      "file": "meme_sighcat.svg",
+      "paths": 31
+    },
+    {
+      "id": "moon",
+      "name": "月亮",
+      "cat": "sky",
+      "tagline": "",
+      "file": "moon.svg",
+      "paths": 44
+    },
+    {
+      "id": "mountain",
+      "name": "高山",
+      "cat": "sky",
+      "tagline": "",
+      "file": "mountain.svg",
+      "paths": 59
+    },
+    {
+      "id": "mushroom",
+      "name": "小蘑菇",
+      "cat": "plant",
+      "tagline": "",
+      "file": "mushroom.svg",
+      "paths": 46
+    },
+    {
+      "id": "octopus",
+      "name": "章鱼",
+      "cat": "ocean",
+      "tagline": "",
+      "file": "octopus.svg",
+      "paths": 160
+    },
+    {
+      "id": "orca",
+      "name": "虎鲸",
+      "cat": "ocean",
+      "tagline": "",
+      "file": "orca.svg",
+      "paths": 26
+    },
+    {
+      "id": "owl",
+      "name": "猫头鹰",
+      "cat": "animal",
+      "tagline": "",
+      "file": "owl.svg",
+      "paths": 148
+    },
+    {
+      "id": "panda",
+      "name": "熊猫",
+      "cat": "animal",
+      "tagline": "",
+      "file": "panda.svg",
+      "paths": 91
+    },
+    {
+      "id": "penguin",
+      "name": "企鹅",
+      "cat": "animal",
+      "tagline": "",
+      "file": "penguin.svg",
+      "paths": 23
+    },
+    {
+      "id": "pizza",
+      "name": "披萨",
+      "cat": "food",
+      "tagline": "",
+      "file": "pizza.svg",
+      "paths": 160
+    },
+    {
+      "id": "playground",
+      "name": "游乐场",
+      "cat": "house",
+      "tagline": "",
+      "file": "playground.svg",
+      "paths": 160
+    },
+    {
+      "id": "ptero",
+      "name": "翼龙",
+      "cat": "dino",
+      "tagline": "",
+      "file": "ptero.svg",
+      "paths": 103
+    },
+    {
+      "id": "pumpkin",
+      "name": "南瓜灯",
+      "cat": "festival",
+      "tagline": "",
+      "file": "pumpkin.svg",
+      "paths": 76
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔子",
+      "cat": "animal",
+      "tagline": "",
+      "file": "rabbit.svg",
+      "paths": 57
+    },
+    {
+      "id": "rainbow",
+      "name": "彩虹",
+      "cat": "sky",
+      "tagline": "",
+      "file": "rainbow.svg",
+      "paths": 13
+    },
+    {
+      "id": "red_packet",
+      "name": "红包",
+      "cat": "festival",
+      "tagline": "",
+      "file": "red_packet.svg",
+      "paths": 37
+    },
+    {
+      "id": "rocket",
+      "name": "小火箭",
+      "cat": "traffic",
+      "tagline": "",
+      "file": "rocket.svg",
+      "paths": 19
+    },
+    {
+      "id": "shark",
+      "name": "鲨鱼",
+      "cat": "ocean",
+      "tagline": "",
+      "file": "shark.svg",
+      "paths": 70
+    },
+    {
+      "id": "snail",
+      "name": "小蜗牛",
+      "cat": "bug",
+      "tagline": "",
+      "file": "snail.svg",
+      "paths": 47
+    },
+    {
+      "id": "star",
+      "name": "星星",
+      "cat": "sky",
+      "tagline": "",
+      "file": "star.svg",
+      "paths": 14
+    },
+    {
+      "id": "stego",
+      "name": "剑龙",
+      "cat": "dino",
+      "tagline": "",
+      "file": "stego.svg",
+      "paths": 90
+    },
+    {
+      "id": "sun",
+      "name": "太阳公公",
+      "cat": "sky",
+      "tagline": "",
+      "file": "sun.svg",
+      "paths": 39
+    },
+    {
+      "id": "sunflower",
+      "name": "向日葵",
+      "cat": "plant",
+      "tagline": "",
+      "file": "sunflower.svg",
+      "paths": 160
+    },
+    {
+      "id": "train",
+      "name": "小火车",
+      "cat": "traffic",
+      "tagline": "",
+      "file": "train.svg",
+      "paths": 160
+    },
+    {
+      "id": "tree",
+      "name": "大树",
+      "cat": "plant",
+      "tagline": "",
+      "file": "tree.svg",
+      "paths": 21
+    },
+    {
+      "id": "tulip",
+      "name": "郁金香",
+      "cat": "plant",
+      "tagline": "",
+      "file": "tulip.svg",
+      "paths": 26
+    },
+    {
+      "id": "turtle",
+      "name": "海龟",
+      "cat": "ocean",
+      "tagline": "",
+      "file": "turtle.svg",
+      "paths": 160
+    },
+    {
+      "id": "watermelon",
+      "name": "西瓜片",
+      "cat": "food",
+      "tagline": "",
+      "file": "watermelon.svg",
+      "paths": 19
+    },
+    {
+      "id": "whale",
+      "name": "蓝鲸",
+      "cat": "ocean",
+      "tagline": "",
+      "file": "whale.svg",
+      "paths": 70
+    },
+    {
+      "id": "windmill",
+      "name": "风车",
+      "cat": "house",
+      "tagline": "",
+      "file": "windmill.svg",
+      "paths": 160
+    }
+  ]
+}
