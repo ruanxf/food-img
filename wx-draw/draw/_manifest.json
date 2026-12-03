@@ -1,12 +1,12 @@
 {
- "version": "4.8",
+ "version": "4.9",
  "base": "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw",
  "roots": [
   "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw",
   "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw",
   "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw"
  ],
- "total": 296,
+ "total": 286,
  "categories": [
   {
    "id": "people",
@@ -134,7 +134,7 @@
    "emoji": "🎁",
    "tagline": "随机遇见一句好话",
    "dir": "blindbox",
-   "count": 60,
+   "count": 50,
    "blind": true
   }
  ],
@@ -3482,126 +3482,6 @@
    "name": "【温柔】",
    "tagline": "【温柔一点，世界也会温柔待你！】",
    "file": "blindbox/50.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named",
-   "blind": true
-  },
-  {
-   "id": "blindbox-51",
-   "cat": "blindbox",
-   "n": 51,
-   "name": "【阳光】",
-   "tagline": "【向日葵抬头，就是在追光！】",
-   "file": "blindbox/51.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named",
-   "blind": true
-  },
-  {
-   "id": "blindbox-52",
-   "cat": "blindbox",
-   "n": 52,
-   "name": "【出发】",
-   "tagline": "【准备好了，就勇敢出发！】",
-   "file": "blindbox/52.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named",
-   "blind": true
-  },
-  {
-   "id": "blindbox-53",
-   "cat": "blindbox",
-   "n": 53,
-   "name": "【成长】",
-   "tagline": "【破茧那一刻，你就长大了！】",
-   "file": "blindbox/53.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named",
-   "blind": true
-  },
-  {
-   "id": "blindbox-54",
-   "cat": "blindbox",
-   "n": 54,
-   "name": "【保护】",
-   "tagline": "【下雨不怕，有我把你遮住！】",
-   "file": "blindbox/54.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named",
-   "blind": true
-  },
-  {
-   "id": "blindbox-55",
-   "cat": "blindbox",
-   "n": 55,
-   "name": "【坚持】",
-   "tagline": "【慢一点没关系，一直在走就好！】",
-   "file": "blindbox/55.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named",
-   "blind": true
-  },
-  {
-   "id": "blindbox-56",
-   "cat": "blindbox",
-   "n": 56,
-   "name": "【活力】",
-   "tagline": "【跳一跳，把精神提起来！】",
-   "file": "blindbox/56.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named",
-   "blind": true
-  },
-  {
-   "id": "blindbox-57",
-   "cat": "blindbox",
-   "n": 57,
-   "name": "【热情】",
-   "tagline": "【一杯热茶，暖手也暖心！】",
-   "file": "blindbox/57.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named",
-   "blind": true
-  },
-  {
-   "id": "blindbox-58",
-   "cat": "blindbox",
-   "n": 58,
-   "name": "【幸福】",
-   "tagline": "【一家人在一起，就是最好的礼物！】",
-   "file": "blindbox/58.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named",
-   "blind": true
-  },
-  {
-   "id": "blindbox-59",
-   "cat": "blindbox",
-   "n": 59,
-   "name": "【畅游】",
-   "tagline": "【在自己的海里，尽情游！】",
-   "file": "blindbox/59.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named",
-   "blind": true
-  },
-  {
-   "id": "blindbox-60",
-   "cat": "blindbox",
-   "n": 60,
-   "name": "【生机】",
-   "tagline": "【小小的叶子，也在努力长大！】",
-   "file": "blindbox/60.png",
    "width": 1344,
    "height": 1792,
    "kind": "named",
