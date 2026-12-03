@@ -1,12 +1,12 @@
 {
- "version": "4.5",
+ "version": "4.6",
  "base": "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw",
  "roots": [
   "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw",
   "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw",
   "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw"
  ],
- "total": 237,
+ "total": 236,
  "categories": [
   {
    "id": "people",
@@ -38,7 +38,7 @@
    "emoji": "🐶",
    "tagline": "来只毛茸茸小伙伴",
    "dir": "pet",
-   "count": 14
+   "count": 13
   },
   {
    "id": "ocean",
@@ -122,9 +122,9 @@
   },
   {
    "id": "object",
-   "name": "其他",
-   "emoji": "🎁",
-   "tagline": "随手画点小东西",
+   "name": "物品",
+   "emoji": "📦",
+   "tagline": "画件身边小物",
    "dir": "object",
    "count": 10
   }
@@ -1017,20 +1017,9 @@
    "kind": "named"
   },
   {
-   "id": "pet-corgi",
-   "cat": "pet",
-   "n": 6,
-   "name": "柯基",
-   "tagline": "来只毛茸茸小伙伴",
-   "file": "pet/pet-corgi.png",
-   "width": 1344,
-   "height": 1792,
-   "kind": "named"
-  },
-  {
    "id": "pet-shiba",
    "cat": "pet",
-   "n": 7,
+   "n": 6,
    "name": "柴犬",
    "tagline": "来只毛茸茸小伙伴",
    "file": "pet/pet-shiba.png",
@@ -1041,7 +1030,7 @@
   {
    "id": "pet-ragdoll",
    "cat": "pet",
-   "n": 8,
+   "n": 7,
    "name": "布偶猫",
    "tagline": "来只毛茸茸小伙伴",
    "file": "pet/pet-ragdoll.png",
@@ -1052,7 +1041,7 @@
   {
    "id": "pet-orangecat",
    "cat": "pet",
-   "n": 9,
+   "n": 8,
    "name": "橘猫",
    "tagline": "来只毛茸茸小伙伴",
    "file": "pet/pet-orangecat.png",
@@ -1063,7 +1052,7 @@
   {
    "id": "pet-rabbit",
    "cat": "pet",
-   "n": 10,
+   "n": 9,
    "name": "小兔子",
    "tagline": "来只毛茸茸小伙伴",
    "file": "pet/pet-rabbit.png",
@@ -1074,7 +1063,7 @@
   {
    "id": "pet-hamster",
    "cat": "pet",
-   "n": 11,
+   "n": 10,
    "name": "仓鼠",
    "tagline": "来只毛茸茸小伙伴",
    "file": "pet/pet-hamster.png",
@@ -1085,7 +1074,7 @@
   {
    "id": "pet-parrot",
    "cat": "pet",
-   "n": 12,
+   "n": 11,
    "name": "鹦鹉",
    "tagline": "来只毛茸茸小伙伴",
    "file": "pet/pet-parrot.png",
@@ -1096,7 +1085,7 @@
   {
    "id": "pet-goldfish",
    "cat": "pet",
-   "n": 13,
+   "n": 12,
    "name": "金鱼缸",
    "tagline": "来只毛茸茸小伙伴",
    "file": "pet/pet-goldfish.png",
@@ -1107,7 +1096,7 @@
   {
    "id": "pet-mech-cat",
    "cat": "pet",
-   "n": 14,
+   "n": 13,
    "name": "机甲小猫",
    "tagline": "来只毛茸茸小伙伴",
    "file": "pet/pet-mech-cat.png",
@@ -2784,7 +2773,7 @@
    "cat": "object",
    "n": 1,
    "name": "小闹钟",
-   "tagline": "随手画点小东西",
+   "tagline": "画件身边小物",
    "file": "object/object-alarm-clock.png",
    "width": 1344,
    "height": 1792,
@@ -2795,7 +2784,7 @@
    "cat": "object",
    "n": 2,
    "name": "雨伞",
-   "tagline": "随手画点小东西",
+   "tagline": "画件身边小物",
    "file": "object/object-umbrella.png",
    "width": 1344,
    "height": 1792,
@@ -2806,7 +2795,7 @@
    "cat": "object",
    "n": 3,
    "name": "书包",
-   "tagline": "随手画点小东西",
+   "tagline": "画件身边小物",
    "file": "object/object-backpack.png",
    "width": 1344,
    "height": 1792,
@@ -2817,7 +2806,7 @@
    "cat": "object",
    "n": 4,
    "name": "奶茶杯",
-   "tagline": "随手画点小东西",
+   "tagline": "画件身边小物",
    "file": "object/object-drink.png",
    "width": 1344,
    "height": 1792,
@@ -2828,7 +2817,7 @@
    "cat": "object",
    "n": 5,
    "name": "台灯",
-   "tagline": "随手画点小东西",
+   "tagline": "画件身边小物",
    "file": "object/object-lamp.png",
    "width": 1344,
    "height": 1792,
@@ -2839,7 +2828,7 @@
    "cat": "object",
    "n": 6,
    "name": "古风书案",
-   "tagline": "随手画点小东西",
+   "tagline": "画件身边小物",
    "file": "object/object-desk.png",
    "width": 1344,
    "height": 1792,
@@ -2850,7 +2839,7 @@
    "cat": "object",
    "n": 7,
    "name": "机甲机器人",
-   "tagline": "随手画点小东西",
+   "tagline": "画件身边小物",
    "file": "object/object-robot.png",
    "width": 1344,
    "height": 1792,
@@ -2861,7 +2850,7 @@
    "cat": "object",
    "n": 8,
    "name": "泰迪熊",
-   "tagline": "随手画点小东西",
+   "tagline": "画件身边小物",
    "file": "object/object-teddy.png",
    "width": 1344,
    "height": 1792,
@@ -2872,7 +2861,7 @@
    "cat": "object",
    "n": 9,
    "name": "积木城堡",
-   "tagline": "随手画点小东西",
+   "tagline": "画件身边小物",
    "file": "object/object-blocks.png",
    "width": 1344,
    "height": 1792,
@@ -2883,7 +2872,7 @@
    "cat": "object",
    "n": 10,
    "name": "菱形风筝",
-   "tagline": "随手画点小东西",
+   "tagline": "画件身边小物",
    "file": "object/object-kite.png",
    "width": 1344,
    "height": 1792,
