@@ -1,0 +1,111 @@
+{
+ "note": "线上文件先不动。等小程序通过审核上线后，再按这张表把文件挪进目标目录，改 manifest 的 file 字段，最后删空目录。",
+ "version": "4.5",
+ "date": "2026-12-03",
+ "groups": [
+  {
+   "fromCat": "handsome",
+   "fromName": "帅哥",
+   "toCat": "people",
+   "toName": "人物",
+   "count": 5,
+   "files": [
+    "handsome/handsome-glasses.png",
+    "handsome/handsome-suit.png",
+    "handsome/handsome-shirt.png",
+    "handsome/handsome-hoodie.png",
+    "handsome/handsome-profile.png"
+   ]
+  },
+  {
+   "fromCat": "beauty",
+   "fromName": "漂亮姐姐",
+   "toCat": "people",
+   "toName": "人物",
+   "count": 5,
+   "files": [
+    "beauty/beauty-long-hair.png",
+    "beauty/beauty-wave.png",
+    "beauty/beauty-ponytail.png",
+    "beauty/beauty-bob.png",
+    "beauty/beauty-smile.png"
+   ]
+  },
+  {
+   "fromCat": "qperson",
+   "fromName": "Q版小人",
+   "toCat": "people",
+   "toName": "人物",
+   "count": 7,
+   "files": [
+    "qperson/qperson-laugh.png",
+    "qperson/qperson-shy.png",
+    "qperson/qperson-angry.png",
+    "qperson/qperson-wink.png",
+    "qperson/qperson-cap.png",
+    "qperson/qperson-twintail.png",
+    "qperson/qperson-cat.png"
+   ]
+  },
+  {
+   "fromCat": "home",
+   "fromName": "家人与家",
+   "toCat": "people",
+   "toName": "人物",
+   "count": 5,
+   "files": [
+    "home/home-baking.png",
+    "home/home-reading.png",
+    "home/home-dinner.png",
+    "home/home-family-photo.png",
+    "home/home-walk.png"
+   ]
+  },
+  {
+   "fromCat": "wild",
+   "fromName": "野生动物",
+   "toCat": "animal",
+   "toName": "动物",
+   "count": 5,
+   "files": [
+    "wild/wild-elephant.png",
+    "wild/wild-lion.png",
+    "wild/wild-panda.png",
+    "wild/wild-giraffe.png",
+    "wild/wild-tiger.png"
+   ]
+  },
+  {
+   "fromCat": "machine",
+   "fromName": "工程车",
+   "toCat": "vehicle",
+   "toName": "交通",
+   "count": 8,
+   "files": [
+    "machine/machine-excavator.png",
+    "machine/machine-mixer.png",
+    "machine/machine-bulldozer.png",
+    "machine/machine-truck-crane.png",
+    "machine/machine-roller.png",
+    "machine/machine-dump.png",
+    "machine/machine-loader.png",
+    "machine/machine-tractor.png"
+   ]
+  },
+  {
+   "fromCat": "fantasy",
+   "fromName": "幻想童话",
+   "toCat": "dino",
+   "toName": "恐龙与传说",
+   "count": 6,
+   "files": [
+    "fantasy/fantasy-unicorn.png",
+    "fantasy/fantasy-dragon.png",
+    "fantasy/fantasy-mermaid.png",
+    "fantasy/fantasy-wand.png",
+    "fantasy/fantasy-castle.png",
+    "fantasy/fantasy-mechdog.png"
+   ]
+  }
+ ]
+}
