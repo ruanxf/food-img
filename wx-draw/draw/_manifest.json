@@ -1,12 +1,12 @@
 {
- "version": 4.1,
+ "version": 4.2,
  "base": "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw",
  "roots": [
   "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw",
   "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw",
   "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw"
  ],
- "total": 178,
+ "total": 212,
  "categories": [
   {
    "id": "handsome",
@@ -38,7 +38,7 @@
    "emoji": "👨‍👩‍👧",
    "tagline": "画个热闹生活场",
    "dir": "people",
-   "count": 9
+   "count": 11
   },
   {
    "id": "qperson",
@@ -62,7 +62,7 @@
    "emoji": "🐶",
    "tagline": "来只毛茸茸小伙伴",
    "dir": "pet",
-   "count": 5
+   "count": 13
   },
   {
    "id": "animal",
@@ -118,7 +118,7 @@
    "emoji": "🍰",
    "tagline": "来个好吃哒😋",
    "dir": "food",
-   "count": 13
+   "count": 16
   },
   {
    "id": "city",
@@ -134,7 +134,7 @@
    "emoji": "🚗",
    "tagline": "画辆嘟嘟小车",
    "dir": "vehicle",
-   "count": 9
+   "count": 17
   },
   {
    "id": "machine",
@@ -150,7 +150,7 @@
    "emoji": "🦕",
    "tagline": "来场恐龙大冒险",
    "dir": "dino",
-   "count": 7
+   "count": 8
   },
   {
    "id": "fantasy",
@@ -158,7 +158,7 @@
    "emoji": "🦄",
    "tagline": "来场童话冒险",
    "dir": "fantasy",
-   "count": 5
+   "count": 6
   },
   {
    "id": "meme",
@@ -182,7 +182,15 @@
    "emoji": "🎉",
    "tagline": "画个节日气氛",
    "dir": "festival",
-   "count": 9
+   "count": 12
+  },
+  {
+   "id": "job",
+   "name": "职业",
+   "emoji": "👮",
+   "tagline": "画个大人上班啦",
+   "dir": "job",
+   "count": 8
   }
  ],
  "items": [
@@ -1788,8 +1796,8 @@
    "name": "汉堡",
    "tagline": "来个好吃哒😋",
    "file": "food/burger.png",
-   "width": 1200,
-   "height": 1500,
+   "width": 1344,
+   "height": 1792,
    "kind": "old",
    "source": "local-vector:burger",
    "old": true
@@ -1801,8 +1809,8 @@
    "name": "甜甜圈",
    "tagline": "来个好吃哒😋",
    "file": "food/donut.png",
-   "width": 1200,
-   "height": 1500,
+   "width": 1344,
+   "height": 1792,
    "kind": "old",
    "source": "local-vector:donut",
    "old": true
@@ -2292,6 +2300,380 @@
    "name": "拖拉机",
    "tagline": "画台大机器",
    "file": "machine/machine-tractor.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-police",
+   "cat": "job",
+   "n": 1,
+   "name": "警察叔叔",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-police.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-teacher",
+   "cat": "job",
+   "n": 2,
+   "name": "老师",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-teacher.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-cook",
+   "cat": "job",
+   "n": 3,
+   "name": "厨师",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-cook.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-postman",
+   "cat": "job",
+   "n": 4,
+   "name": "邮递员",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-postman.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-nurse",
+   "cat": "job",
+   "n": 5,
+   "name": "护士",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-nurse.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-busdriver",
+   "cat": "job",
+   "n": 6,
+   "name": "公交司机",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-busdriver.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-scientist",
+   "cat": "job",
+   "n": 7,
+   "name": "科学家",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-scientist.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-farmer",
+   "cat": "job",
+   "n": 8,
+   "name": "农民伯伯",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-farmer.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "vehicle-firetruck",
+   "cat": "vehicle",
+   "n": 10,
+   "name": "消防车",
+   "tagline": "画辆嘟嘟小车",
+   "file": "vehicle/vehicle-firetruck.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "vehicle-ambulance",
+   "cat": "vehicle",
+   "n": 11,
+   "name": "救护车",
+   "tagline": "画辆嘟嘟小车",
+   "file": "vehicle/vehicle-ambulance.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "vehicle-policecar",
+   "cat": "vehicle",
+   "n": 12,
+   "name": "警车",
+   "tagline": "画辆嘟嘟小车",
+   "file": "vehicle/vehicle-policecar.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "vehicle-ship",
+   "cat": "vehicle",
+   "n": 13,
+   "name": "大轮船",
+   "tagline": "画辆嘟嘟小车",
+   "file": "vehicle/vehicle-ship.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "vehicle-metro",
+   "cat": "vehicle",
+   "n": 14,
+   "name": "地铁列车",
+   "tagline": "画辆嘟嘟小车",
+   "file": "vehicle/vehicle-metro.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "vehicle-balloon",
+   "cat": "vehicle",
+   "n": 15,
+   "name": "热气球",
+   "tagline": "画辆嘟嘟小车",
+   "file": "vehicle/vehicle-balloon.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "vehicle-scooter",
+   "cat": "vehicle",
+   "n": 16,
+   "name": "滑板车",
+   "tagline": "画辆嘟嘟小车",
+   "file": "vehicle/vehicle-scooter.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "vehicle-airliner",
+   "cat": "vehicle",
+   "n": 17,
+   "name": "大客机",
+   "tagline": "画辆嘟嘟小车",
+   "file": "vehicle/vehicle-airliner.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "pet-corgi",
+   "cat": "pet",
+   "n": 6,
+   "name": "柯基",
+   "tagline": "来只毛茸茸小伙伴",
+   "file": "pet/pet-corgi.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "pet-shiba",
+   "cat": "pet",
+   "n": 7,
+   "name": "柴犬",
+   "tagline": "来只毛茸茸小伙伴",
+   "file": "pet/pet-shiba.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "pet-ragdoll",
+   "cat": "pet",
+   "n": 8,
+   "name": "布偶猫",
+   "tagline": "来只毛茸茸小伙伴",
+   "file": "pet/pet-ragdoll.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "pet-orangecat",
+   "cat": "pet",
+   "n": 9,
+   "name": "橘猫",
+   "tagline": "来只毛茸茸小伙伴",
+   "file": "pet/pet-orangecat.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "pet-rabbit",
+   "cat": "pet",
+   "n": 10,
+   "name": "小兔子",
+   "tagline": "来只毛茸茸小伙伴",
+   "file": "pet/pet-rabbit.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "pet-hamster",
+   "cat": "pet",
+   "n": 11,
+   "name": "仓鼠",
+   "tagline": "来只毛茸茸小伙伴",
+   "file": "pet/pet-hamster.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "pet-parrot",
+   "cat": "pet",
+   "n": 12,
+   "name": "鹦鹉",
+   "tagline": "来只毛茸茸小伙伴",
+   "file": "pet/pet-parrot.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "pet-goldfish",
+   "cat": "pet",
+   "n": 13,
+   "name": "金鱼缸",
+   "tagline": "来只毛茸茸小伙伴",
+   "file": "pet/pet-goldfish.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "food-tanghulu",
+   "cat": "food",
+   "n": 14,
+   "name": "糖葫芦",
+   "tagline": "来个好吃哒😋",
+   "file": "food/food-tanghulu.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "food-fruitplate",
+   "cat": "food",
+   "n": 15,
+   "name": "水果拼盘",
+   "tagline": "来个好吃哒😋",
+   "file": "food/food-fruitplate.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "food-baozi",
+   "cat": "food",
+   "n": 16,
+   "name": "一笼包子",
+   "tagline": "来个好吃哒😋",
+   "file": "food/food-baozi.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "festival-dragon",
+   "cat": "festival",
+   "n": 10,
+   "name": "舞龙",
+   "tagline": "画个节日气氛",
+   "file": "festival/festival-dragon.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "festival-zongzi",
+   "cat": "festival",
+   "n": 11,
+   "name": "两个粽子",
+   "tagline": "画个节日气氛",
+   "file": "festival/festival-zongzi.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "festival-mooncake",
+   "cat": "festival",
+   "n": 12,
+   "name": "月饼配茶",
+   "tagline": "画个节日气氛",
+   "file": "festival/festival-mooncake.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "dino-mech",
+   "cat": "dino",
+   "n": 8,
+   "name": "机械小恐龙",
+   "tagline": "来场恐龙大冒险",
+   "file": "dino/dino-mech.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "fantasy-mechdog",
+   "cat": "fantasy",
+   "n": 6,
+   "name": "机械小狗",
+   "tagline": "来场童话冒险",
+   "file": "fantasy/fantasy-mechdog.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "people-hanfu-girl",
+   "cat": "people",
+   "n": 10,
+   "name": "古风小姑娘",
+   "tagline": "画个热闹生活场",
+   "file": "people/people-hanfu-girl.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "people-hanfu-boy",
+   "cat": "people",
+   "n": 11,
+   "name": "古风小书生",
+   "tagline": "画个热闹生活场",
+   "file": "people/people-hanfu-boy.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
