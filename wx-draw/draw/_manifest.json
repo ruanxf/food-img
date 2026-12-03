@@ -1,12 +1,12 @@
 {
- "version": 4.2,
+ "version": 4.3,
  "base": "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw",
  "roots": [
   "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw",
   "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw",
   "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw"
  ],
- "total": 212,
+ "total": 237,
  "categories": [
   {
    "id": "handsome",
@@ -70,7 +70,7 @@
    "emoji": "🐱",
    "tagline": "画只毛茸茸朋友",
    "dir": "animal",
-   "count": 10
+   "count": 14
   },
   {
    "id": "wild",
@@ -190,7 +190,31 @@
    "emoji": "👮",
    "tagline": "画个大人上班啦",
    "dir": "job",
-   "count": 8
+   "count": 13
+  },
+  {
+   "id": "gufeng",
+   "name": "古风",
+   "emoji": "🏮",
+   "tagline": "画幅古风小画",
+   "dir": "gufeng",
+   "count": 6
+  },
+  {
+   "id": "mech",
+   "name": "机甲",
+   "emoji": "🤖",
+   "tagline": "画台酷机甲",
+   "dir": "mech",
+   "count": 5
+  },
+  {
+   "id": "toy",
+   "name": "玩具",
+   "emoji": "🧸",
+   "tagline": "画个心爱玩具",
+   "dir": "toy",
+   "count": 5
   }
  ],
  "items": [
@@ -2674,6 +2698,281 @@
    "name": "古风小书生",
    "tagline": "画个热闹生活场",
    "file": "people/people-hanfu-boy.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "gufeng-lantern-girl",
+   "cat": "gufeng",
+   "n": 1,
+   "name": "提灯小姑娘",
+   "tagline": "画幅古风小画",
+   "file": "gufeng/gufeng-lantern-girl.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "gufeng-bridge",
+   "cat": "gufeng",
+   "n": 2,
+   "name": "小石拱桥",
+   "tagline": "画幅古风小画",
+   "file": "gufeng/gufeng-bridge.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "gufeng-boat",
+   "cat": "gufeng",
+   "n": 3,
+   "name": "乌篷小船",
+   "tagline": "画幅古风小画",
+   "file": "gufeng/gufeng-boat.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "gufeng-pavilion",
+   "cat": "gufeng",
+   "n": 4,
+   "name": "古风凉亭",
+   "tagline": "画幅古风小画",
+   "file": "gufeng/gufeng-pavilion.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "gufeng-house",
+   "cat": "gufeng",
+   "n": 5,
+   "name": "古风小屋",
+   "tagline": "画幅古风小画",
+   "file": "gufeng/gufeng-house.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "gufeng-desk",
+   "cat": "gufeng",
+   "n": 6,
+   "name": "古风书案",
+   "tagline": "画幅古风小画",
+   "file": "gufeng/gufeng-desk.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "mech-robot",
+   "cat": "mech",
+   "n": 1,
+   "name": "机甲机器人",
+   "tagline": "画台酷机甲",
+   "file": "mech/mech-robot.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "mech-car",
+   "cat": "mech",
+   "n": 2,
+   "name": "机甲赛车",
+   "tagline": "画台酷机甲",
+   "file": "mech/mech-car.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "mech-plane",
+   "cat": "mech",
+   "n": 3,
+   "name": "机甲飞机",
+   "tagline": "画台酷机甲",
+   "file": "mech/mech-plane.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "mech-cat",
+   "cat": "mech",
+   "n": 4,
+   "name": "机甲小猫",
+   "tagline": "画台酷机甲",
+   "file": "mech/mech-cat.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "mech-stego",
+   "cat": "mech",
+   "n": 5,
+   "name": "机甲剑龙",
+   "tagline": "画台酷机甲",
+   "file": "mech/mech-stego.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "toy-teddy",
+   "cat": "toy",
+   "n": 1,
+   "name": "泰迪熊",
+   "tagline": "画个心爱玩具",
+   "file": "toy/toy-teddy.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "toy-blocks",
+   "cat": "toy",
+   "n": 2,
+   "name": "积木城堡",
+   "tagline": "画个心爱玩具",
+   "file": "toy/toy-blocks.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "toy-rc-car",
+   "cat": "toy",
+   "n": 3,
+   "name": "遥控小汽车",
+   "tagline": "画个心爱玩具",
+   "file": "toy/toy-rc-car.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "toy-kite",
+   "cat": "toy",
+   "n": 4,
+   "name": "菱形风筝",
+   "tagline": "画个心爱玩具",
+   "file": "toy/toy-kite.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "toy-train",
+   "cat": "toy",
+   "n": 5,
+   "name": "玩具小火车",
+   "tagline": "画个心爱玩具",
+   "file": "toy/toy-train.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-courier",
+   "cat": "job",
+   "n": 9,
+   "name": "快递员",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-courier.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-barber",
+   "cat": "job",
+   "n": 10,
+   "name": "理发师",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-barber.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-painter",
+   "cat": "job",
+   "n": 11,
+   "name": "画家",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-painter.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-vet",
+   "cat": "job",
+   "n": 12,
+   "name": "兽医",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-vet.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "job-athlete",
+   "cat": "job",
+   "n": 13,
+   "name": "运动员",
+   "tagline": "画个大人上班啦",
+   "file": "job/job-athlete.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "animal-giraffe",
+   "cat": "animal",
+   "n": 11,
+   "name": "长颈鹿",
+   "tagline": "画只毛茸茸朋友",
+   "file": "animal/animal-giraffe.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "animal-monkey",
+   "cat": "animal",
+   "n": 12,
+   "name": "小猴子",
+   "tagline": "画只毛茸茸朋友",
+   "file": "animal/animal-monkey.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "animal-alpaca",
+   "cat": "animal",
+   "n": 13,
+   "name": "小羊驼",
+   "tagline": "画只毛茸茸朋友",
+   "file": "animal/animal-alpaca.png",
+   "width": 1344,
+   "height": 1792,
+   "kind": "named"
+  },
+  {
+   "id": "animal-squirrel",
+   "cat": "animal",
+   "n": 14,
+   "name": "小松鼠",
+   "tagline": "画只毛茸茸朋友",
+   "file": "animal/animal-squirrel.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
