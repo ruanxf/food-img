@@ -1,7 +1,7 @@
 {
- "note": "线上文件先不动。等小程序通过审核上线后，再按这张表把文件挪进目标目录，改 manifest 的 file 字段，最后删空目录。",
- "version": "4.6",
- "date": "2026-12-03",
+ "note": "2026-12-04 迁移完成：41 张已复制到 people/animal/vehicle/dino，manifest 和 drawNamed.js 已切新路径，7 个旧目录及旧图已删除。旧目录备份在 /tmp/draw_old_cats_backup/old-cats-20261204.zip。",
+ "version": "5.0",
+ "date": "2026-12-04",
  "groups": [
   {
    "fromCat": "handsome",
@@ -107,5 +107,7 @@
     "fantasy/fantasy-mechdog.png"
    ]
   }
- ]
+ ],
+ "status": "deleted",
+ "deletedAt": "2026-12-04"
 }

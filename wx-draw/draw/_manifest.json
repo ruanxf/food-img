@@ -1,10 +1,10 @@
 {
- "version": "4.9",
+ "version": "5.0",
  "base": "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw",
  "roots": [
   "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw",
-  "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw",
-  "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw"
+  "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw",
+  "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw"
  ],
  "total": 286,
  "categories": [
@@ -14,15 +14,7 @@
    "emoji": "👨‍👩‍👧",
    "tagline": "画个热闹生活场",
    "dir": "people",
-   "count": 47
-  },
-  {
-   "id": "princess",
-   "name": "公主",
-   "emoji": "👑",
-   "tagline": "画位小公主",
-   "dir": "princess",
-   "count": 7
+   "count": 54
   },
   {
    "id": "animal",
@@ -145,7 +137,7 @@
    "n": 1,
    "name": "戴眼镜的哥哥",
    "tagline": "画个热闹生活场",
-   "file": "handsome/handsome-glasses.png",
+   "file": "people/handsome-glasses.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -156,7 +148,7 @@
    "n": 2,
    "name": "西装哥哥",
    "tagline": "画个热闹生活场",
-   "file": "handsome/handsome-suit.png",
+   "file": "people/handsome-suit.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -167,7 +159,7 @@
    "n": 3,
    "name": "衬衫哥哥",
    "tagline": "画个热闹生活场",
-   "file": "handsome/handsome-shirt.png",
+   "file": "people/handsome-shirt.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -178,7 +170,7 @@
    "n": 4,
    "name": "连帽卫衣哥哥",
    "tagline": "画个热闹生活场",
-   "file": "handsome/handsome-hoodie.png",
+   "file": "people/handsome-hoodie.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -189,7 +181,7 @@
    "n": 5,
    "name": "侧脸哥哥",
    "tagline": "画个热闹生活场",
-   "file": "handsome/handsome-profile.png",
+   "file": "people/handsome-profile.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -200,7 +192,7 @@
    "n": 6,
    "name": "长发姐姐",
    "tagline": "画个热闹生活场",
-   "file": "beauty/beauty-long-hair.png",
+   "file": "people/beauty-long-hair.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -211,7 +203,7 @@
    "n": 7,
    "name": "招手女孩",
    "tagline": "画个热闹生活场",
-   "file": "beauty/beauty-wave.png",
+   "file": "people/beauty-wave.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -222,7 +214,7 @@
    "n": 8,
    "name": "马尾姐姐",
    "tagline": "画个热闹生活场",
-   "file": "beauty/beauty-ponytail.png",
+   "file": "people/beauty-ponytail.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -233,7 +225,7 @@
    "n": 9,
    "name": "短发女孩",
    "tagline": "画个热闹生活场",
-   "file": "beauty/beauty-bob.png",
+   "file": "people/beauty-bob.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -244,7 +236,7 @@
    "n": 10,
    "name": "微笑女孩",
    "tagline": "画个热闹生活场",
-   "file": "beauty/beauty-smile.png",
+   "file": "people/beauty-smile.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -538,7 +530,7 @@
    "n": 36,
    "name": "大笑男孩",
    "tagline": "画个热闹生活场",
-   "file": "qperson/qperson-laugh.png",
+   "file": "people/qperson-laugh.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -549,7 +541,7 @@
    "n": 37,
    "name": "害羞女孩",
    "tagline": "画个热闹生活场",
-   "file": "qperson/qperson-shy.png",
+   "file": "people/qperson-shy.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -560,7 +552,7 @@
    "n": 38,
    "name": "生气男孩",
    "tagline": "画个热闹生活场",
-   "file": "qperson/qperson-angry.png",
+   "file": "people/qperson-angry.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -571,7 +563,7 @@
    "n": 39,
    "name": "眨眼女孩",
    "tagline": "画个热闹生活场",
-   "file": "qperson/qperson-wink.png",
+   "file": "people/qperson-wink.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -582,7 +574,7 @@
    "n": 40,
    "name": "戴帽男孩",
    "tagline": "画个热闹生活场",
-   "file": "qperson/qperson-cap.png",
+   "file": "people/qperson-cap.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -593,7 +585,7 @@
    "n": 41,
    "name": "双马尾女孩",
    "tagline": "画个热闹生活场",
-   "file": "qperson/qperson-twintail.png",
+   "file": "people/qperson-twintail.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -604,7 +596,7 @@
    "n": 42,
    "name": "抱猫女孩",
    "tagline": "画个热闹生活场",
-   "file": "qperson/qperson-cat.png",
+   "file": "people/qperson-cat.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -615,7 +607,7 @@
    "n": 43,
    "name": "一起做点心",
    "tagline": "画个热闹生活场",
-   "file": "home/home-baking.png",
+   "file": "people/home-baking.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -626,7 +618,7 @@
    "n": 44,
    "name": "客厅读书",
    "tagline": "画个热闹生活场",
-   "file": "home/home-reading.png",
+   "file": "people/home-reading.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -637,7 +629,7 @@
    "n": 45,
    "name": "一家聚餐",
    "tagline": "画个热闹生活场",
-   "file": "home/home-dinner.png",
+   "file": "people/home-dinner.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -648,7 +640,7 @@
    "n": 46,
    "name": "全家合影",
    "tagline": "画个热闹生活场",
-   "file": "home/home-family-photo.png",
+   "file": "people/home-family-photo.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -659,15 +651,15 @@
    "n": 47,
    "name": "一家人散步",
    "tagline": "画个热闹生活场",
-   "file": "home/home-walk.png",
+   "file": "people/home-walk.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
   },
   {
    "id": "princess-wave",
-   "cat": "princess",
-   "n": 1,
+   "cat": "people",
+   "n": 48,
    "name": "招手公主",
    "tagline": "画位小公主",
    "file": "princess/princess-wave.png",
@@ -677,8 +669,8 @@
   },
   {
    "id": "princess-sit",
-   "cat": "princess",
-   "n": 2,
+   "cat": "people",
+   "n": 49,
    "name": "坐着公主",
    "tagline": "画位小公主",
    "file": "princess/princess-sit.png",
@@ -688,8 +680,8 @@
   },
   {
    "id": "princess-spin",
-   "cat": "princess",
-   "n": 3,
+   "cat": "people",
+   "n": 50,
    "name": "转圈公主",
    "tagline": "画位小公主",
    "file": "princess/princess-spin.png",
@@ -699,8 +691,8 @@
   },
   {
    "id": "princess-bear",
-   "cat": "princess",
-   "n": 4,
+   "cat": "people",
+   "n": 51,
    "name": "抱熊公主",
    "tagline": "画位小公主",
    "file": "princess/princess-bear.png",
@@ -710,8 +702,8 @@
   },
   {
    "id": "princess-umbrella",
-   "cat": "princess",
-   "n": 5,
+   "cat": "people",
+   "n": 52,
    "name": "撑伞公主",
    "tagline": "画位小公主",
    "file": "princess/princess-umbrella.png",
@@ -721,8 +713,8 @@
   },
   {
    "id": "princess-wreath",
-   "cat": "princess",
-   "n": 6,
+   "cat": "people",
+   "n": 53,
    "name": "花环公主",
    "tagline": "画位小公主",
    "file": "princess/princess-wreath.png",
@@ -732,8 +724,8 @@
   },
   {
    "id": "princess-curtsy",
-   "cat": "princess",
-   "n": 7,
+   "cat": "people",
+   "n": 54,
    "name": "行礼公主",
    "tagline": "画位小公主",
    "file": "princess/princess-curtsy.png",
@@ -921,7 +913,7 @@
    "n": 15,
    "name": "大象",
    "tagline": "画只毛茸茸朋友",
-   "file": "wild/wild-elephant.png",
+   "file": "animal/wild-elephant.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -932,7 +924,7 @@
    "n": 16,
    "name": "小狮子",
    "tagline": "画只毛茸茸朋友",
-   "file": "wild/wild-lion.png",
+   "file": "animal/wild-lion.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -943,7 +935,7 @@
    "n": 17,
    "name": "熊猫",
    "tagline": "画只毛茸茸朋友",
-   "file": "wild/wild-panda.png",
+   "file": "animal/wild-panda.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -954,7 +946,7 @@
    "n": 18,
    "name": "长颈鹿",
    "tagline": "画只毛茸茸朋友",
-   "file": "wild/wild-giraffe.png",
+   "file": "animal/wild-giraffe.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -965,7 +957,7 @@
    "n": 19,
    "name": "老虎",
    "tagline": "画只毛茸茸朋友",
-   "file": "wild/wild-tiger.png",
+   "file": "animal/wild-tiger.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2285,7 +2277,7 @@
    "n": 22,
    "name": "挖掘机",
    "tagline": "画辆嘟嘟小车",
-   "file": "machine/machine-excavator.png",
+   "file": "vehicle/machine-excavator.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2296,7 +2288,7 @@
    "n": 23,
    "name": "搅拌车",
    "tagline": "画辆嘟嘟小车",
-   "file": "machine/machine-mixer.png",
+   "file": "vehicle/machine-mixer.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2307,7 +2299,7 @@
    "n": 24,
    "name": "推土机",
    "tagline": "画辆嘟嘟小车",
-   "file": "machine/machine-bulldozer.png",
+   "file": "vehicle/machine-bulldozer.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2318,7 +2310,7 @@
    "n": 25,
    "name": "汽车吊",
    "tagline": "画辆嘟嘟小车",
-   "file": "machine/machine-truck-crane.png",
+   "file": "vehicle/machine-truck-crane.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2329,7 +2321,7 @@
    "n": 26,
    "name": "压路机",
    "tagline": "画辆嘟嘟小车",
-   "file": "machine/machine-roller.png",
+   "file": "vehicle/machine-roller.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2340,7 +2332,7 @@
    "n": 27,
    "name": "翻斗车",
    "tagline": "画辆嘟嘟小车",
-   "file": "machine/machine-dump.png",
+   "file": "vehicle/machine-dump.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2351,7 +2343,7 @@
    "n": 28,
    "name": "铲车",
    "tagline": "画辆嘟嘟小车",
-   "file": "machine/machine-loader.png",
+   "file": "vehicle/machine-loader.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2362,7 +2354,7 @@
    "n": 29,
    "name": "拖拉机",
    "tagline": "画辆嘟嘟小车",
-   "file": "machine/machine-tractor.png",
+   "file": "vehicle/machine-tractor.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2486,7 +2478,7 @@
    "n": 10,
    "name": "云朵独角兽",
    "tagline": "来场恐龙大冒险",
-   "file": "fantasy/fantasy-unicorn.png",
+   "file": "dino/fantasy-unicorn.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2497,7 +2489,7 @@
    "n": 11,
    "name": "小飞龙",
    "tagline": "来场恐龙大冒险",
-   "file": "fantasy/fantasy-dragon.png",
+   "file": "dino/fantasy-dragon.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2508,7 +2500,7 @@
    "n": 12,
    "name": "美人鱼",
    "tagline": "来场恐龙大冒险",
-   "file": "fantasy/fantasy-mermaid.png",
+   "file": "dino/fantasy-mermaid.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2519,7 +2511,7 @@
    "n": 13,
    "name": "星星魔法棒",
    "tagline": "来场恐龙大冒险",
-   "file": "fantasy/fantasy-wand.png",
+   "file": "dino/fantasy-wand.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2530,7 +2522,7 @@
    "n": 14,
    "name": "童话城堡",
    "tagline": "来场恐龙大冒险",
-   "file": "fantasy/fantasy-castle.png",
+   "file": "dino/fantasy-castle.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
@@ -2541,7 +2533,7 @@
    "n": 15,
    "name": "机械小狗",
    "tagline": "来场恐龙大冒险",
-   "file": "fantasy/fantasy-mechdog.png",
+   "file": "dino/fantasy-mechdog.png",
    "width": 1344,
    "height": 1792,
    "kind": "named"
