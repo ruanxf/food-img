@@ -1,12 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "base": "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
   "roots": [
     "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
     "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
     "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw-manhua"
   ],
-  "total": 49,
+  "total": 99,
   "categories": [
     {
       "id": "xianxia",
@@ -22,7 +22,7 @@
       "emoji": "🐲",
       "tagline": "国风小神仙，喜气又精神",
       "dir": "guofeng",
-      "count": 10
+      "count": 40
     },
     {
       "id": "people",
@@ -55,6 +55,22 @@
       "tagline": "海陆空小车，全都出发",
       "dir": "vehicle",
       "count": 6
+    },
+    {
+      "id": "ruishou",
+      "name": "国风瑞兽",
+      "emoji": "🦄",
+      "tagline": "祥瑞神兽，福气满满",
+      "dir": "ruishou",
+      "count": 10
+    },
+    {
+      "id": "feast",
+      "name": "超级大餐",
+      "emoji": "🍲",
+      "tagline": "看着就流口水的大餐",
+      "dir": "feast",
+      "count": 10
     }
   ],
   "items": [
@@ -252,6 +268,336 @@
       "name": "白虎小勇士",
       "tagline": "白虎出山，奶凶奶凶",
       "file": "guofeng/guofeng-white-tiger.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-baize",
+      "cat": "guofeng",
+      "n": 11,
+      "name": "白泽小神童",
+      "tagline": "通晓万物，手捧天书",
+      "file": "guofeng/guofeng-baize.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-bifang",
+      "cat": "guofeng",
+      "n": 12,
+      "name": "毕方小神鸟",
+      "tagline": "一足神鸟，衔火而来",
+      "file": "guofeng/guofeng-bifang.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-kunpeng",
+      "cat": "guofeng",
+      "n": 13,
+      "name": "鲲鹏小神子",
+      "tagline": "鲲化为鹏，扶摇万里",
+      "file": "guofeng/guofeng-kunpeng.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-nine-color-deer",
+      "cat": "guofeng",
+      "n": 14,
+      "name": "九色鹿小仙女",
+      "tagline": "九色灵鹿，踏彩云来",
+      "file": "guofeng/guofeng-nine-color-deer.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-jingwei",
+      "cat": "guofeng",
+      "n": 15,
+      "name": "精卫小神女",
+      "tagline": "衔石填海，小小志气",
+      "file": "guofeng/guofeng-jingwei.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-yinglong",
+      "cat": "guofeng",
+      "n": 16,
+      "name": "应龙小神将",
+      "tagline": "双翼天龙，呼风唤雨",
+      "file": "guofeng/guofeng-yinglong.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-chenghuang",
+      "cat": "guofeng",
+      "n": 17,
+      "name": "乘黄小仙童",
+      "tagline": "背生玉角，寿逾两千",
+      "file": "guofeng/guofeng-chenghuang.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-zouwu",
+      "cat": "guofeng",
+      "n": 18,
+      "name": "驺吾小勇士",
+      "tagline": "五彩长尾，日行千里",
+      "file": "guofeng/guofeng-zouwu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-dangkang",
+      "cat": "guofeng",
+      "n": 19,
+      "name": "当康小福星",
+      "tagline": "小豚报丰年，稻穗满仓",
+      "file": "guofeng/guofeng-dangkang.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-fuzhu",
+      "cat": "guofeng",
+      "n": 20,
+      "name": "夫诸小水仙",
+      "tagline": "四角白鹿，踏水而行",
+      "file": "guofeng/guofeng-fuzhu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-wenyao",
+      "cat": "guofeng",
+      "n": 21,
+      "name": "文鳐鱼小仙童",
+      "tagline": "鱼身鸟翼，夜飞报丰年",
+      "file": "guofeng/guofeng-wenyao.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-xuangui",
+      "cat": "guofeng",
+      "n": 22,
+      "name": "旋龟小寿星",
+      "tagline": "鸟首蛇尾，灵龟长寿",
+      "file": "guofeng/guofeng-xuangui.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-lushu",
+      "cat": "guofeng",
+      "n": 23,
+      "name": "鹿蜀小瑞童",
+      "tagline": "虎纹白马，宜子孙",
+      "file": "guofeng/guofeng-lushu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-guanguan",
+      "cat": "guofeng",
+      "n": 24,
+      "name": "灌灌小乐师",
+      "tagline": "青羽红尾，佩之不惑",
+      "file": "guofeng/guofeng-guanguan.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-tiangou",
+      "cat": "guofeng",
+      "n": 25,
+      "name": "天狗小护卫",
+      "tagline": "白首小狸，御凶护安",
+      "file": "guofeng/guofeng-tiangou.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-luwu",
+      "cat": "guofeng",
+      "n": 26,
+      "name": "陆吾小神将",
+      "tagline": "昆仑山神，九尾小虎将",
+      "file": "guofeng/guofeng-luwu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-yingzhao",
+      "cat": "guofeng",
+      "n": 27,
+      "name": "英招小飞骑",
+      "tagline": "虎纹飞马，守护仙园",
+      "file": "guofeng/guofeng-yingzhao.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-zhulong",
+      "cat": "guofeng",
+      "n": 28,
+      "name": "烛龙小神君",
+      "tagline": "睁眼为昼，闭眼为夜",
+      "file": "guofeng/guofeng-zhulong.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-qingniao",
+      "cat": "guofeng",
+      "n": 29,
+      "name": "青鸟小信使",
+      "tagline": "西王母信使，青羽传书",
+      "file": "guofeng/guofeng-qingniao.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-qilin",
+      "cat": "guofeng",
+      "n": 30,
+      "name": "麒麟小瑞童",
+      "tagline": "麟片生光，祥瑞临门",
+      "file": "guofeng/guofeng-qilin.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-kuafu",
+      "cat": "guofeng",
+      "n": 31,
+      "name": "夸父小追日",
+      "tagline": "大步追日，永不停脚",
+      "file": "guofeng/guofeng-kuafu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-chang-e",
+      "cat": "guofeng",
+      "n": 32,
+      "name": "嫦娥小月仙",
+      "tagline": "月宫仙子，玉兔相伴",
+      "file": "guofeng/guofeng-chang-e.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-houyi",
+      "cat": "guofeng",
+      "n": 33,
+      "name": "后羿小神箭",
+      "tagline": "金弓在手，神箭少年",
+      "file": "guofeng/guofeng-houyi.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-nuwa",
+      "cat": "guofeng",
+      "n": 34,
+      "name": "女娲小娲皇",
+      "tagline": "五色补天，彩蛇神女",
+      "file": "guofeng/guofeng-nuwa.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-dayu",
+      "cat": "guofeng",
+      "n": 35,
+      "name": "大禹小治水",
+      "tagline": "斗笠治水，小龙相助",
+      "file": "guofeng/guofeng-dayu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-shennong",
+      "cat": "guofeng",
+      "n": 36,
+      "name": "神农小药王",
+      "tagline": "尝遍百草，药香满篓",
+      "file": "guofeng/guofeng-shennong.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-cangjie",
+      "cat": "guofeng",
+      "n": 37,
+      "name": "仓颉小造字",
+      "tagline": "观鸟兽迹，造出文字",
+      "file": "guofeng/guofeng-cangjie.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-leizu",
+      "cat": "guofeng",
+      "n": 38,
+      "name": "嫘祖小织娘",
+      "tagline": "桑叶养蚕，彩丝织衣",
+      "file": "guofeng/guofeng-leizu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-linglun",
+      "cat": "guofeng",
+      "n": 39,
+      "name": "伶伦小乐师",
+      "tagline": "竹笛定音，五律初成",
+      "file": "guofeng/guofeng-linglun.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-pangu",
+      "cat": "guofeng",
+      "n": 40,
+      "name": "盘古小巨人",
+      "tagline": "托起天穹，开天辟地",
+      "file": "guofeng/guofeng-pangu.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
@@ -593,6 +939,226 @@
       "name": "蓝白小飞机",
       "tagline": "小飞机穿云，甩出白线",
       "file": "vehicle/vehicle-plane.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-pixiu",
+      "cat": "ruishou",
+      "n": 1,
+      "name": "貔貅小瑞兽",
+      "tagline": "招财瑞兽，宝珠纳福",
+      "file": "ruishou/ruishou-pixiu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-fenghuang",
+      "cat": "ruishou",
+      "n": 2,
+      "name": "凤凰小神鸟",
+      "tagline": "百鸟之王，彩羽流光",
+      "file": "ruishou/ruishou-fenghuang.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-longma",
+      "cat": "ruishou",
+      "n": 3,
+      "name": "龙马小瑞兽",
+      "tagline": "龙首马身，河图呈祥",
+      "file": "ruishou/ruishou-longma.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-xiezhi",
+      "cat": "ruishou",
+      "n": 4,
+      "name": "獬豸小神兽",
+      "tagline": "独角明镜，明辨是非",
+      "file": "ruishou/ruishou-xiezhi.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-lion",
+      "cat": "ruishou",
+      "n": 5,
+      "name": "瑞狮小福将",
+      "tagline": "红金瑞狮，绣球迎福",
+      "file": "ruishou/ruishou-lion.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-jinwu",
+      "cat": "ruishou",
+      "n": 6,
+      "name": "三足金乌",
+      "tagline": "三足神鸟，托起太阳",
+      "file": "ruishou/ruishou-jinwu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-crane",
+      "cat": "ruishou",
+      "n": 7,
+      "name": "仙鹤小寿星",
+      "tagline": "丹顶仙鹤，松芝长寿",
+      "file": "ruishou/ruishou-crane.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-jinchan",
+      "cat": "ruishou",
+      "n": 8,
+      "name": "金蟾小福兽",
+      "tagline": "金蟾坐荷，招财进宝",
+      "file": "ruishou/ruishou-jinchan.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-longgui",
+      "cat": "ruishou",
+      "n": 9,
+      "name": "龙龟小寿星",
+      "tagline": "龙首龟身，洛书长寿",
+      "file": "ruishou/ruishou-longgui.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-yutu",
+      "cat": "ruishou",
+      "n": 10,
+      "name": "玉兔小药童",
+      "tagline": "月宫玉兔，捣药桂花",
+      "file": "ruishou/ruishou-yutu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-feast-hotpot",
+      "cat": "feast",
+      "n": 1,
+      "name": "麻辣火锅大餐",
+      "tagline": "红油翻滚，满桌鲜香",
+      "file": "feast/feast-hotpot.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-feast-bbq",
+      "cat": "feast",
+      "n": 2,
+      "name": "炭火烧烤套餐",
+      "tagline": "炭火滋滋，串串冒油",
+      "file": "feast/feast-bbq.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-feast-seafood",
+      "cat": "feast",
+      "n": 3,
+      "name": "海鲜大咖拼盘",
+      "tagline": "虾蟹贝蚝，鲜到冒泡",
+      "file": "feast/feast-seafood.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-feast-duck",
+      "cat": "feast",
+      "n": 4,
+      "name": "北京烤鸭套餐",
+      "tagline": "片皮烤鸭，薄饼一卷",
+      "file": "feast/feast-duck.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-feast-dimsum",
+      "cat": "feast",
+      "n": 5,
+      "name": "广式早茶点心大餐",
+      "tagline": "一盅两件，慢慢叹茶",
+      "file": "feast/feast-dimsum.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-feast-sushi",
+      "cat": "feast",
+      "n": 6,
+      "name": "日式寿司刺身大餐",
+      "tagline": "刺身寿司，冰爽鲜美",
+      "file": "feast/feast-sushi.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-feast-friedchicken",
+      "cat": "feast",
+      "n": 7,
+      "name": "黄金炸鸡汉堡大餐",
+      "tagline": "炸鸡汉堡，外脆里嫩",
+      "file": "feast/feast-friedchicken.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-feast-steak",
+      "cat": "feast",
+      "n": 8,
+      "name": "铁板牛排大餐",
+      "tagline": "铁板滋滋，肉汁满满",
+      "file": "feast/feast-steak.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-feast-crayfish",
+      "cat": "feast",
+      "n": 9,
+      "name": "麻辣小龙虾大餐",
+      "tagline": "红亮虾山，麻辣过瘾",
+      "file": "feast/feast-crayfish.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-feast-dessert",
+      "cat": "feast",
+      "n": 10,
+      "name": "豪华甜品下午茶大餐",
+      "tagline": "蛋糕奶茶，甜到心里",
+      "file": "feast/feast-dessert.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
