@@ -17,6 +17,14 @@
       "count": 40
     },
     {
+      "id": "ruishou",
+      "name": "国风瑞兽",
+      "emoji": "🦄",
+      "tagline": "祥瑞神兽，福气满满",
+      "dir": "ruishou",
+      "count": 10
+    },
+    {
       "id": "xianxia",
       "name": "古风修仙",
       "emoji": "✨",
@@ -55,14 +63,6 @@
       "tagline": "海陆空小车，全都出发",
       "dir": "vehicle",
       "count": 6
-    },
-    {
-      "id": "ruishou",
-      "name": "国风瑞兽",
-      "emoji": "🦄",
-      "tagline": "祥瑞神兽，福气满满",
-      "dir": "ruishou",
-      "count": 10
     }
   ],
   "items": [
