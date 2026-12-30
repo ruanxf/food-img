@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "base": "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
   "roots": [
     "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
@@ -9,20 +9,20 @@
   "total": 97,
   "categories": [
     {
-      "id": "xianxia",
-      "name": "古风修仙",
-      "emoji": "✨",
-      "tagline": "华服配饰，仙气拉满",
-      "dir": "xianxia",
-      "count": 8
-    },
-    {
       "id": "guofeng",
       "name": "国风神话",
       "emoji": "🐲",
       "tagline": "国风小神仙，喜气又精神",
       "dir": "guofeng",
       "count": 40
+    },
+    {
+      "id": "xianxia",
+      "name": "古风修仙",
+      "emoji": "✨",
+      "tagline": "华服配饰，仙气拉满",
+      "dir": "xianxia",
+      "count": 8
     },
     {
       "id": "people",
@@ -44,9 +44,9 @@
       "id": "food",
       "name": "美食",
       "emoji": "🍰",
-      "tagline": "甜甜小点心，越看越开心",
+      "tagline": "点心和大餐，越看越想吃",
       "dir": "food",
-      "count": 8
+      "count": 16
     },
     {
       "id": "vehicle",
@@ -63,14 +63,6 @@
       "tagline": "祥瑞神兽，福气满满",
       "dir": "ruishou",
       "count": 10
-    },
-    {
-      "id": "feast",
-      "name": "超级大餐",
-      "emoji": "🍲",
-      "tagline": "看着就流口水的大餐",
-      "dir": "feast",
-      "count": 8
     }
   ],
   "items": [
@@ -1055,88 +1047,88 @@
     },
     {
       "id": "mh-feast-hotpot",
-      "cat": "feast",
-      "n": 1,
+      "cat": "food",
+      "n": 9,
       "name": "麻辣火锅大餐",
       "tagline": "红油翻滚，满桌鲜香",
-      "file": "feast/feast-hotpot.png",
+      "file": "food/feast-hotpot.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
     },
     {
       "id": "mh-feast-bbq",
-      "cat": "feast",
-      "n": 2,
+      "cat": "food",
+      "n": 10,
       "name": "炭火烧烤套餐",
       "tagline": "炭火滋滋，串串冒油",
-      "file": "feast/feast-bbq.png",
+      "file": "food/feast-bbq.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
     },
     {
       "id": "mh-feast-seafood",
-      "cat": "feast",
-      "n": 3,
+      "cat": "food",
+      "n": 11,
       "name": "海鲜大咖拼盘",
       "tagline": "虾蟹贝蚝，鲜到冒泡",
-      "file": "feast/feast-seafood.png",
+      "file": "food/feast-seafood.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
     },
     {
       "id": "mh-feast-duck",
-      "cat": "feast",
-      "n": 4,
+      "cat": "food",
+      "n": 12,
       "name": "北京烤鸭套餐",
       "tagline": "片皮烤鸭，薄饼一卷",
-      "file": "feast/feast-duck.png",
+      "file": "food/feast-duck.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
     },
     {
       "id": "mh-feast-dimsum",
-      "cat": "feast",
-      "n": 5,
+      "cat": "food",
+      "n": 13,
       "name": "广式早茶点心大餐",
       "tagline": "一盅两件，慢慢叹茶",
-      "file": "feast/feast-dimsum.png",
+      "file": "food/feast-dimsum.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
     },
     {
       "id": "mh-feast-friedchicken",
-      "cat": "feast",
-      "n": 6,
+      "cat": "food",
+      "n": 14,
       "name": "黄金炸鸡汉堡大餐",
       "tagline": "炸鸡汉堡，外脆里嫩",
-      "file": "feast/feast-friedchicken.png",
+      "file": "food/feast-friedchicken.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
     },
     {
       "id": "mh-feast-steak",
-      "cat": "feast",
-      "n": 7,
+      "cat": "food",
+      "n": 15,
       "name": "铁板牛排大餐",
       "tagline": "铁板滋滋，肉汁满满",
-      "file": "feast/feast-steak.png",
+      "file": "food/feast-steak.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
     },
     {
       "id": "mh-feast-dessert",
-      "cat": "feast",
-      "n": 8,
+      "cat": "food",
+      "n": 16,
       "name": "豪华甜品下午茶大餐",
       "tagline": "蛋糕奶茶，甜到心里",
-      "file": "feast/feast-dessert.png",
+      "file": "food/feast-dessert.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
