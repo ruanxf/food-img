@@ -1,12 +1,12 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "base": "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
   "roots": [
     "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
     "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
     "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw-manhua"
   ],
-  "total": 97,
+  "total": 93,
   "categories": [
     {
       "id": "guofeng",
@@ -54,7 +54,7 @@
       "emoji": "🍰",
       "tagline": "点心和大餐，越看越想吃",
       "dir": "food",
-      "count": 16
+      "count": 12
     },
     {
       "id": "vehicle",
@@ -1046,42 +1046,9 @@
       "kind": "named"
     },
     {
-      "id": "mh-feast-hotpot",
-      "cat": "food",
-      "n": 9,
-      "name": "麻辣火锅大餐",
-      "tagline": "红油翻滚，满桌鲜香",
-      "file": "food/feast-hotpot.png",
-      "width": 1344,
-      "height": 1792,
-      "kind": "named"
-    },
-    {
-      "id": "mh-feast-bbq",
-      "cat": "food",
-      "n": 10,
-      "name": "炭火烧烤套餐",
-      "tagline": "炭火滋滋，串串冒油",
-      "file": "food/feast-bbq.png",
-      "width": 1344,
-      "height": 1792,
-      "kind": "named"
-    },
-    {
-      "id": "mh-feast-seafood",
-      "cat": "food",
-      "n": 11,
-      "name": "海鲜大咖拼盘",
-      "tagline": "虾蟹贝蚝，鲜到冒泡",
-      "file": "food/feast-seafood.png",
-      "width": 1344,
-      "height": 1792,
-      "kind": "named"
-    },
-    {
       "id": "mh-feast-duck",
       "cat": "food",
-      "n": 12,
+      "n": 9,
       "name": "北京烤鸭套餐",
       "tagline": "片皮烤鸭，薄饼一卷",
       "file": "food/feast-duck.png",
@@ -1092,7 +1059,7 @@
     {
       "id": "mh-feast-dimsum",
       "cat": "food",
-      "n": 13,
+      "n": 10,
       "name": "广式早茶点心大餐",
       "tagline": "一盅两件，慢慢叹茶",
       "file": "food/feast-dimsum.png",
@@ -1103,7 +1070,7 @@
     {
       "id": "mh-feast-friedchicken",
       "cat": "food",
-      "n": 14,
+      "n": 11,
       "name": "黄金炸鸡汉堡大餐",
       "tagline": "炸鸡汉堡，外脆里嫩",
       "file": "food/feast-friedchicken.png",
@@ -1112,20 +1079,9 @@
       "kind": "named"
     },
     {
-      "id": "mh-feast-steak",
-      "cat": "food",
-      "n": 15,
-      "name": "铁板牛排大餐",
-      "tagline": "铁板滋滋，肉汁满满",
-      "file": "food/feast-steak.png",
-      "width": 1344,
-      "height": 1792,
-      "kind": "named"
-    },
-    {
       "id": "mh-feast-dessert",
       "cat": "food",
-      "n": 16,
+      "n": 12,
       "name": "豪华甜品下午茶大餐",
       "tagline": "蛋糕奶茶，甜到心里",
       "file": "food/feast-dessert.png",
