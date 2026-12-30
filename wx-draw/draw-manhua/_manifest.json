@@ -1,12 +1,12 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "base": "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
   "roots": [
     "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
     "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
     "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw-manhua"
   ],
-  "total": 99,
+  "total": 97,
   "categories": [
     {
       "id": "xianxia",
@@ -70,7 +70,7 @@
       "emoji": "🍲",
       "tagline": "看着就流口水的大餐",
       "dir": "feast",
-      "count": 10
+      "count": 8
     }
   ],
   "items": [
@@ -1109,20 +1109,9 @@
       "kind": "named"
     },
     {
-      "id": "mh-feast-sushi",
-      "cat": "feast",
-      "n": 6,
-      "name": "日式寿司刺身大餐",
-      "tagline": "刺身寿司，冰爽鲜美",
-      "file": "feast/feast-sushi.png",
-      "width": 1344,
-      "height": 1792,
-      "kind": "named"
-    },
-    {
       "id": "mh-feast-friedchicken",
       "cat": "feast",
-      "n": 7,
+      "n": 6,
       "name": "黄金炸鸡汉堡大餐",
       "tagline": "炸鸡汉堡，外脆里嫩",
       "file": "feast/feast-friedchicken.png",
@@ -1133,7 +1122,7 @@
     {
       "id": "mh-feast-steak",
       "cat": "feast",
-      "n": 8,
+      "n": 7,
       "name": "铁板牛排大餐",
       "tagline": "铁板滋滋，肉汁满满",
       "file": "feast/feast-steak.png",
@@ -1142,20 +1131,9 @@
       "kind": "named"
     },
     {
-      "id": "mh-feast-crayfish",
-      "cat": "feast",
-      "n": 9,
-      "name": "麻辣小龙虾大餐",
-      "tagline": "红亮虾山，麻辣过瘾",
-      "file": "feast/feast-crayfish.png",
-      "width": 1344,
-      "height": 1792,
-      "kind": "named"
-    },
-    {
       "id": "mh-feast-dessert",
       "cat": "feast",
-      "n": 10,
+      "n": 8,
       "name": "豪华甜品下午茶大餐",
       "tagline": "蛋糕奶茶，甜到心里",
       "file": "feast/feast-dessert.png",
