@@ -6,7 +6,7 @@
     "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
     "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw-manhua"
   ],
-  "total": 204,
+  "total": 203,
   "categories": [
     {
       "id": "guofeng",
@@ -38,7 +38,7 @@
       "emoji": "📚",
       "tagline": "西游三国，水浒红楼",
       "dir": "mingzhu",
-      "count": 91
+      "count": 90
     },
     {
       "id": "people",
@@ -2253,20 +2253,9 @@
       "kind": "named"
     },
     {
-      "id": "mh-mingzhu-xiyou-nezha",
-      "cat": "mingzhu",
-      "n": 86,
-      "name": "哪吒(né zhā)",
-      "tagline": "混天绫舞，风火轮飞",
-      "file": "mingzhu/mingzhu-xiyou-nezha.png",
-      "width": 1344,
-      "height": 1792,
-      "kind": "named"
-    },
-    {
       "id": "mh-mingzhu-xiyou-lituo",
       "cat": "mingzhu",
-      "n": 87,
+      "n": 86,
       "name": "托塔李天王",
       "tagline": "宝塔在手，天兵列阵",
       "file": "mingzhu/mingzhu-xiyou-lituo.png",
@@ -2277,7 +2266,7 @@
     {
       "id": "mh-mingzhu-xiyou-taibai",
       "cat": "mingzhu",
-      "n": 88,
+      "n": 87,
       "name": "太白金星",
       "tagline": "白须慈眉，仙杖引路",
       "file": "mingzhu/mingzhu-xiyou-taibai.png",
@@ -2288,7 +2277,7 @@
     {
       "id": "mh-mingzhu-xiyou-aoguang",
       "cat": "mingzhu",
-      "n": 89,
+      "n": 88,
       "name": "东海龙王敖广(áo guǎng)",
       "tagline": "碧海龙宫，兴云布雨",
       "file": "mingzhu/mingzhu-xiyou-aoguang.png",
@@ -2299,7 +2288,7 @@
     {
       "id": "mh-mingzhu-xiyou-wangmu",
       "cat": "mingzhu",
-      "n": 90,
+      "n": 89,
       "name": "王母娘娘",
       "tagline": "蟠桃盛会，瑶池仙姿",
       "file": "mingzhu/mingzhu-xiyou-wangmu.png",
@@ -2310,7 +2299,7 @@
     {
       "id": "mh-mingzhu-xiyou-gaocuilan",
       "cat": "mingzhu",
-      "n": 91,
+      "n": 90,
       "name": "高翠兰",
       "tagline": "高老庄里，温柔姑娘",
       "file": "mingzhu/mingzhu-xiyou-gaocuilan.png",
