@@ -1,12 +1,12 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "base": "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
   "roots": [
     "https://cdn.jsdmirror.com/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
     "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw-manhua",
     "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw-manhua"
   ],
-  "total": 173,
+  "total": 193,
   "categories": [
     {
       "id": "guofeng",
@@ -14,7 +14,7 @@
       "emoji": "🐲",
       "tagline": "国风小神仙，喜气又精神",
       "dir": "guofeng",
-      "count": 40
+      "count": 50
     },
     {
       "id": "ruishou",
@@ -22,7 +22,7 @@
       "emoji": "🦄",
       "tagline": "祥瑞神兽，福气满满",
       "dir": "ruishou",
-      "count": 10
+      "count": 20
     },
     {
       "id": "xianxia",
@@ -1973,6 +1973,226 @@
       "name": "香菱",
       "tagline": "淡粉襦裙，双丫诗笺",
       "file": "mingzhu/mingzhu-honglou-xiangling.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-fuxi",
+      "cat": "guofeng",
+      "n": 41,
+      "name": "伏羲小卦师",
+      "tagline": "一画开天，八卦初成",
+      "file": "guofeng/guofeng-fuxi.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-chiyou",
+      "cat": "guofeng",
+      "n": 42,
+      "name": "蚩尤小战神",
+      "tagline": "铜头铁额，战斧生风",
+      "file": "guofeng/guofeng-chiyou.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-leigong",
+      "cat": "guofeng",
+      "n": 43,
+      "name": "雷公小雷神",
+      "tagline": "雷锤一落，电光闪闪",
+      "file": "guofeng/guofeng-leigong.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-dianmu",
+      "cat": "guofeng",
+      "n": 44,
+      "name": "电母小闪仙",
+      "tagline": "镜光一照，闪电开路",
+      "file": "guofeng/guofeng-dianmu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-fengbo",
+      "cat": "guofeng",
+      "n": 45,
+      "name": "风伯小风神",
+      "tagline": "风袋一开，呼啦满天",
+      "file": "guofeng/guofeng-fengbo.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-yushi",
+      "cat": "guofeng",
+      "n": 46,
+      "name": "雨师小雨仙",
+      "tagline": "甘霖一洒，万物冒芽",
+      "file": "guofeng/guofeng-yushi.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-yuelao",
+      "cat": "guofeng",
+      "n": 47,
+      "name": "月老小红线",
+      "tagline": "红线一牵，好缘来到",
+      "file": "guofeng/guofeng-yuelao.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-caishen",
+      "cat": "guofeng",
+      "n": 48,
+      "name": "财神小元宝",
+      "tagline": "元宝一抱，财气进门",
+      "file": "guofeng/guofeng-caishen.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-shouxing",
+      "cat": "guofeng",
+      "n": 49,
+      "name": "寿星小仙翁",
+      "tagline": "寿桃一捧，福寿绵长",
+      "file": "guofeng/guofeng-shouxing.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-guofeng-zhinv",
+      "cat": "guofeng",
+      "n": 50,
+      "name": "织女小云锦",
+      "tagline": "银河织锦，星光成衣",
+      "file": "guofeng/guofeng-zhinv.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-qinglong",
+      "cat": "ruishou",
+      "n": 11,
+      "name": "青龙小神兽",
+      "tagline": "东方守护，青玉明珠",
+      "file": "ruishou/ruishou-qinglong.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-jinli",
+      "cat": "ruishou",
+      "n": 12,
+      "name": "锦鲤小福鱼",
+      "tagline": "一跃龙门，好运连连",
+      "file": "ruishou/ruishou-jinli.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-baixiang",
+      "cat": "ruishou",
+      "n": 13,
+      "name": "白象小祥瑞",
+      "tagline": "白象献莲，吉祥平安",
+      "file": "ruishou/ruishou-baixiang.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-kongque",
+      "cat": "ruishou",
+      "n": 14,
+      "name": "孔雀小仙鸟",
+      "tagline": "开屏纳福，富贵吉祥",
+      "file": "ruishou/ruishou-kongque.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-xique",
+      "cat": "ruishou",
+      "n": 15,
+      "name": "喜鹊小报喜",
+      "tagline": "枝头一叫，喜事来到",
+      "file": "ruishou/ruishou-xique.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-yuanyang",
+      "cat": "ruishou",
+      "n": 16,
+      "name": "鸳鸯小双双",
+      "tagline": "成双成对，甜甜蜜蜜",
+      "file": "ruishou/ruishou-yuanyang.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-bianfu",
+      "cat": "ruishou",
+      "n": 17,
+      "name": "蝙蝠小福气",
+      "tagline": "福到眼前，如意满堂",
+      "file": "ruishou/ruishou-bianfu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-aoyu",
+      "cat": "ruishou",
+      "n": 18,
+      "name": "鳌鱼小跃龙",
+      "tagline": "龙头鱼身，跃浪登科",
+      "file": "ruishou/ruishou-aoyu.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-chongming",
+      "cat": "ruishou",
+      "n": 19,
+      "name": "重明小神鸟",
+      "tagline": "双瞳照夜，驱邪迎祥",
+      "file": "ruishou/ruishou-chongming.png",
+      "width": 1344,
+      "height": 1792,
+      "kind": "named"
+    },
+    {
+      "id": "mh-ruishou-nianshou",
+      "cat": "ruishou",
+      "n": 20,
+      "name": "年兽小团圆",
+      "tagline": "灯笼一挂，新年团圆",
+      "file": "ruishou/ruishou-nianshou.png",
       "width": 1344,
       "height": 1792,
       "kind": "named"
