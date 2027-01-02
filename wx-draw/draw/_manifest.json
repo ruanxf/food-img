@@ -6,7 +6,7 @@
     "https://jsdelivr.b-cdn.net/gh/ruanxf/food-img@main/wx-draw/draw",
     "https://testingcf.jsdelivr.net/gh/ruanxf/food-img@main/wx-draw/draw"
   ],
-  "total": 324,
+  "total": 323,
   "categories": [
     {
       "id": "people",
@@ -22,7 +22,7 @@
       "emoji": "🐱",
       "tagline": "画只毛茸茸朋友",
       "dir": "animal",
-      "count": 30
+      "count": 29
     },
     {
       "id": "pet",
@@ -1933,9 +1933,11 @@
       "name": "农场",
       "tagline": "农场飘来青草香",
       "file": "city/farm.png",
-      "width": 1344,
-      "height": 1792,
-      "kind": "named"
+      "width": 1200,
+      "height": 1500,
+      "kind": "old",
+      "source": "local-vector:farm",
+      "old": true
     },
     {
       "id": "old-bridge",
@@ -3484,20 +3486,9 @@
       "kind": "named"
     },
     {
-      "id": "animal-sheep",
-      "cat": "animal",
-      "n": 23,
-      "name": "小绵羊",
-      "tagline": "云朵一样的卷卷毛",
-      "file": "animal/animal-sheep.png",
-      "width": 1344,
-      "height": 1792,
-      "kind": "named"
-    },
-    {
       "id": "animal-raccoon",
       "cat": "animal",
-      "n": 24,
+      "n": 23,
       "name": "小浣熊",
       "tagline": "戴着眼罩洗果子",
       "file": "animal/animal-raccoon.png",
@@ -3508,7 +3499,7 @@
     {
       "id": "animal-kangaroo",
       "cat": "animal",
-      "n": 25,
+      "n": 24,
       "name": "小袋鼠",
       "tagline": "口袋里露出小脑袋",
       "file": "animal/animal-kangaroo.png",
@@ -3519,7 +3510,7 @@
     {
       "id": "animal-hippo",
       "cat": "animal",
-      "n": 26,
+      "n": 25,
       "name": "小河马",
       "tagline": "河马泡在水里打盹",
       "file": "animal/animal-hippo.png",
@@ -3530,7 +3521,7 @@
     {
       "id": "animal-rhino",
       "cat": "animal",
-      "n": 27,
+      "n": 26,
       "name": "小犀牛",
       "tagline": "鼻尖顶着一个小角",
       "file": "animal/animal-rhino.png",
@@ -3563,7 +3554,7 @@
     {
       "id": "animal-flamingo",
       "cat": "animal",
-      "n": 28,
+      "n": 27,
       "name": "火烈鸟",
       "tagline": "火烈鸟单脚站在水里",
       "file": "animal/animal-flamingo.png",
@@ -3574,7 +3565,7 @@
     {
       "id": "animal-rooster",
       "cat": "animal",
-      "n": 29,
+      "n": 28,
       "name": "大公鸡",
       "tagline": "天一亮就伸长脖子",
       "file": "animal/animal-rooster.png",
@@ -3585,7 +3576,7 @@
     {
       "id": "animal-duck",
       "cat": "animal",
-      "n": 30,
+      "n": 29,
       "name": "小鸭子",
       "tagline": "小鸭摇摇摆摆下水",
       "file": "animal/animal-duck.png",
